@@ -1,0 +1,83 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #ebf2ff;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card {
+  background-color:rgb(255, 255, 213);
+  width: 360px;
+  padding: 25px 30px;
+  border-radius: 10px;
+  border: 1px solid #dbe4ff;
+}
+
+h1 {
+  text-align: center;
+  color: black;
+}
+
+#time {
+  text-align: center;
+  font-size: 38px;
+  font-weight: bold;
+  color: black;
+  margin-bottom: 27px;
+}
+
+.buttons {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-weight:bold;
+}
+
+button {
+  flex: 1;
+  padding: 10px;
+  font-size: 17px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  color: white;
+}
+
+.start { background-color: #004de6; }
+.pause { background-color: #f09400; }
+.reset { background-color: #d01515; }
+.lap   { background-color: #415964; }
+
+button:hover {
+  opacity: 0.9;
+}
+
+.lap-section {
+  margin-top: 20px;
+}
+
+.lap-section h3 {
+  font-size: 14px;
+  color: black;
+  margin-bottom: 8px;
+}
+
+#laps {
+  max-height: 130px;
+  overflow-y: auto;
+  padding-left: 0;
+}
+
+#laps li {
+  list-style: none;
+  font-size: 14px;
+  padding: 6px 8px;
+  color:black;
+  border-radius: 4px;
+  background: hsl(226, 100%, 97%);
+  margin-bottom: 6px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.11)
+}
